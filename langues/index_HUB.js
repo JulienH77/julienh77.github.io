@@ -36,6 +36,10 @@
 				project_dataviz25_title: "Concours Dataviz 2025",
 				dataviz25_desc: "Carte interactive sur les oiseaux du Grand Est.",
 
+				nav_contests: "Concours Dataviz",
+				project_contests_title: "Concours Dataviz",
+				contests_desc: "Mes participations aux concours de visualisation de données.",
+				
 				see_project: "Voir le projet →",
 				play: "Jouer →",
 				footer: "© 2025 Julien Houziaux — Seulement par pur amusement",
@@ -79,6 +83,10 @@
 				project_dataviz25_title: "Dataviz Competition 2025",
 				dataviz25_desc: "Interactive map of birds in the Grand Est region.",
 
+				nav_contests: "Dataviz competitions",
+				project_contests_title: "Dataviz competitions",
+				contests_desc: "My entries in data visualization competitions.",
+				
 				see_project: "View project →",
 				play: "Play →",
 				footer: "© 2025 Julien Houziaux — Just for fun",
