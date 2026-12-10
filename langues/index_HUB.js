@@ -29,13 +29,7 @@
 
 				project_guessr_title: "Haute-Marne Guessr",
 				guessr_desc: "Mini jeu façon GeoGuessr limité à la Haute-Marne.",
-
-				project_dataviz24_title: "Concours Dataviz 2024",
-				dataviz24_desc: "Carte interactive production/consommation d'électricité du Grand Est.",
-
-				project_dataviz25_title: "Concours Dataviz 2025",
-				dataviz25_desc: "Carte interactive sur les oiseaux du Grand Est.",
-
+				
 				nav_contests: "Concours Dataviz",
 				project_contests_title: "Concours Dataviz",
 				contests_desc: "Mes participations aux concours de visualisation de données.",
@@ -76,12 +70,6 @@
 
 				project_guessr_title: "Haute-Marne Guessr",
 				guessr_desc: "Mini game in the style of GeoGuessr, limited to Haute-Marne.",
-
-				project_dataviz24_title: "Dataviz Competition 2024",
-				dataviz24_desc: "Interactive map of electricity prod/cons in the Grand Est region.",
-
-				project_dataviz25_title: "Dataviz Competition 2025",
-				dataviz25_desc: "Interactive map of birds in the Grand Est region.",
 
 				nav_contests: "Dataviz competitions",
 				project_contests_title: "Dataviz competitions",
