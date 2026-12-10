@@ -408,6 +408,82 @@ footer {
 
 
 
+/* -------- */
+/* autre ajouts */
+/* --- CONCOURS DATAVIZ --- */
+
+#concours {
+    scroll-margin-top: 5rem;
+}
+
+/* Conteneur des années */
+.contest-years {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin-top: auto;
+}
+
+/* Boutons des concours */
+.contest-year {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+
+    padding: 0.9rem 0.4rem;
+
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 8px;
+
+    color: var(--accent);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: 
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Icônes */
+.contest-year i {
+    font-size: 1.3rem;
+}
+
+/* Survol */
+.contest-year:hover {
+    background: rgba(56, 189, 248, 0.18);
+    border-color: var(--accent);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.15);
+}
+
+/* Navigation au clavier */
+.contest-year:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Clic */
+.contest-year:active {
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
